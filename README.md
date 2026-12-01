@@ -15,11 +15,15 @@ None! The print works out of the box! Or plate, if you wanna be technically accu
 
 ## BOM
 |product|material|cost (usd)|
+|-------|--------|----------|
 |3d printed stand|pla||
 
 Watch a video of it in action!
+
 https://github.com/user-attachments/assets/0377ff8a-f0cd-4106-a05f-fec4b57a7e19
+
 And some photos too!!
+
 <img width="512" height="385" alt="image" src="https://github.com/user-attachments/assets/17b34faf-a91d-4acb-8c16-b7600f4d0c28" />
 <img width="1292" height="972" alt="image" src="https://github.com/user-attachments/assets/344b5187-bfa5-47a7-b829-7e3afc4d5286" />
 <img width="1292" height="972" alt="image" src="https://github.com/user-attachments/assets/923c9db5-bc53-49d6-9222-492e066ac284" />
