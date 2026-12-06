@@ -16,7 +16,7 @@ None! The print works out of the box! Or plate, if you wanna be technically accu
 ## BOM
 |product|material|cost (usd)|
 |-------|--------|----------|
-|3d printed stand|pla||
+|3d printed stand|pla|1.76|
 
 Watch a video of it in action!
 
